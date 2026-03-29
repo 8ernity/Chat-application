@@ -1,0 +1,14 @@
+# Node modules
+node_modules
+
+# Next.js build files
+.next
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+
+# Logs
+npm-debug.log
