@@ -33,6 +33,30 @@ A modern WhatsApp-like chat application built using **Next.js** and **React**, f
 
 ---
 
+## 🔄 Data Flow Diagram
+
+```mermaid
+graph LR
+
+    USER1[User A]
+    USER2[User B]
+
+    UI[Frontend]
+    SERVER[Backend]
+    SOCKET[WebSocket]
+    DB[(Database)]
+
+    USER1 -->|Send Message| UI
+    UI -->|Emit Event| SOCKET
+
+    SOCKET -->|Transmit| SERVER
+    SERVER -->|Store Message| DB
+
+    SERVER -->|Broadcast| SOCKET
+    SOCKET --> UI
+    UI -->|Display Message| USER2
+```
+
 ## 📁 Project Structure
 
 ```
